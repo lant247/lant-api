@@ -10,12 +10,16 @@
     "start": "node dist/server.js",
     "admin:add": "tsx scripts/add_admin.ts",
     "admin:delete": "tsx scripts/delete_admin.ts",
-    "admin:update": "tsx scripts/update_admin.ts"
+    "admin:update": "tsx scripts/update_admin.ts",
+    "db:clean": "tsx scripts/clean_database.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cookie-parser": "^1.4.7",
